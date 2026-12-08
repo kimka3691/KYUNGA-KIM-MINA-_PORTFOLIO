@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Mina Kim — Portfolio</title>
+  <meta name="claude:search" content="A clean, professional portfolio website for a cognitive science student focused on product design and UX research. Visitors click project logo cards to open case studies, read experience, and view the résumé in a pop-up. White and cool grey with a pink accent and large sans-serif type, like a designer’s personal site.">
+  <meta name="description" content="Mina Kim: Cognitive Science student at UC Berkeley focused on Product Design and UX Research.">
+  <meta property="og:title" content="Mina Kim — Portfolio">
+  <meta property="og:description" content="Product Design and UX Research work by Mina Kim.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&display=swap">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip" href="#work">Skip to work</a>
+
+  <header class="top">
+    <a class="mark" href="#home">Mina Kim<i aria-hidden="true"></i></a>
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <button class="nav-btn" type="button" data-open-resume>Resume</button>
+      <a class="nav-cta" href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <p class="hello">Hi, I am Mina.</p>
+      <h1 id="hero-title">I study how people think, and design products around it.</h1>
+      <dl class="hero-meta">
+        <div><dt>Studying</dt><dd>Cognitive Science, UC Berkeley</dd></div>
+        <div><dt>Focus</dt><dd>Product Design, UX Research</dd></div>
+        <div><dt>Now</dt><dd>Open to internships</dd></div>
+      </dl>
+    </section>
+
+    <section class="work" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <div class="work-head">
+          <h2 id="work-title">Selected work</h2>
+          <p>Click a project to see the details.</p>
+        </div>
+        <div class="tiles" id="tiles"></div>
+        <noscript><p>Turn on JavaScript to see the projects.</p></noscript>
+      </div>
+    </section>
+
+    <section class="about wrap" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About</h2>
+      <div class="about-text">
+        <p>I’m interested in Product Design and UX Research. I like understanding users through research and turning what I learn into clear, intuitive experiences.</p>
+        <p>My background in cognitive science helps me design for how people actually notice, decide, and act. In research, I look for where things break, not only where they work.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Education</dt><dd>B.A. Cognitive Science, UC Berkeley<br>Expected Spring 2027 · GPA 3.97</dd></div>
+        <div><dt>Certification</dt><dd>Meta Principles of UX/UI</dd></div>
+        <div><dt>Design</dt><dd>Figma, Canva, Illustrator, Photoshop</dd></div>
+        <div><dt>Research &amp; tools</dt><dd>User research, usability testing, Python, MATLAB</dd></div>
+      </dl>
+    </section>
+
+    <section class="exp wrap" aria-labelledby="exp-title">
+      <h2 id="exp-title">Experience</h2>
+      <ol class="exp-list" id="exp-list"></ol>
+      <button class="text-btn" type="button" data-open-resume>View full résumé</button>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="wrap">
+      <h2>Let’s talk.</h2>
+      <p class="note">I’m looking for Product Design and UX Research internships. Email is the best way to reach me.</p>
+      <div class="links" id="links"></div>
+      <div class="base">
+        <span>© 2026 Mina Kim</span>
+        <a href="#home">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="story" id="story" aria-labelledby="story-title">
+    <button class="close" aria-label="Close">×</button>
+    <div id="story-body"></div>
+  </dialog>
+
+  <dialog class="story resume" id="resume" aria-labelledby="resume-title">
+    <button class="close" aria-label="Close résumé">×</button>
+    <div class="r-head">
+      <h2 id="resume-title">Résumé</h2>
+      <a class="r-dl" id="resume-pdf" href="./resume.pdf" target="_blank" rel="noopener">Open PDF ↗</a>
+    </div>
+    <div class="r-pages" id="resume-pages"></div>
+  </dialog>
+
+  <script src="./content.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
